@@ -1,0 +1,147 @@
+:root {
+  --bg: #eef2f7;
+  --panel: #ffffff;
+  --text: #1f2328;
+  --muted: #667085;
+  --primary: #3b82f6;
+  --primary-2: #1e40af;
+  --radius: 16px;
+  --shadow: 0 12px 30px rgba(16, 24, 40, 0.08);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+.app {
+  max-width: 1180px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 18px;
+}
+.sidebar {
+  background: var(--panel);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px;
+}
+.sb-title {
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.nav button {
+  padding: 12px 14px;
+  border: 1px solid #e6e8ec;
+  background: #f9fafb;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.nav button.active {
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+  color: #fff;
+  border-color: transparent;
+}
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #cbd5e1;
+  display: inline-block;
+}
+.nav button.active .dot {
+  background: #22d3ee;
+}
+
+.pane {
+  background: var(--panel);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.pane-head {
+  padding: 18px 20px;
+  border-bottom: 1px solid #edf0f4;
+}
+.pane-head h2 {
+  margin: 0;
+  font-size: 20px;
+}
+.pane-body {
+  padding: 20px;
+}
+.alert {
+  padding: 12px;
+  background: #fff7ed;
+  border: 1px solid #ffedd5;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  color: #7c2d12;
+}
+.card {
+  border: 1px solid #edf0f4;
+  border-radius: 14px;
+  padding: 16px;
+  background: #fff;
+}
+.card h3 {
+  margin-top: 0;
+}
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+label {
+  font-size: 13px;
+  color: var(--muted);
+}
+.control {
+  margin-top: 6px;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e6e8ec;
+  border-radius: 12px;
+}
+.btn {
+  margin-top: 12px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn:hover {
+  background: var(--primary-2);
+}
+.result {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px dashed #e5e7eb;
+  background: #f8fafc;
+  border-radius: 12px;
+  min-height: 24px;
+  white-space: pre-line;
+}
+@media (max-width: 780px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .row {
+    grid-template-columns: 1fr;
+  }
+}

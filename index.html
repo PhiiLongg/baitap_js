@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bài tập JS – Buổi 2–3</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="layout">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+          <div class="sb-title">Bài tập JS – Buổi 2–3</div>
+          <div class="nav" id="nav">
+            <button data-tab="b1" class="active">
+              <span class="dot"></span> Bài 1
+            </button>
+            <button data-tab="b2"><span class="dot"></span> Bài 2</button>
+            <button data-tab="b3"><span class="dot"></span> Bài 3</button>
+            <button data-tab="b4"><span class="dot"></span> Bài 4</button>
+            <button data-tab="b5"><span class="dot"></span> Bài 5</button>
+          </div>
+        </aside>
+
+        <!-- MAIN PANE -->
+        <section class="pane">
+          <div class="pane-head">
+            <h2 id="pane-title">Tính tiền lương nhân viên</h2>
+          </div>
+          <div class="pane-body">
+            
+            </div>
+
+            <!-- TAB: Bài 1 -->
+            <div class="tab card" id="tab-b1">
+              <h3>💼 Bài 1: Tính tiền lương nhân viên</h3>
+              <div class="row">
+                <div>
+                  <label>Lương 1 ngày (VND)</label>
+                  <input
+                    id="b1_rate"
+                    type="number"
+                    value="100000"
+                    min="0"
+                    class="control"
+                  />
+                </div>
+                <div>
+                  <label>Số ngày làm</label>
+                  <input
+                    id="b1_days"
+                    type="number"
+                    min="0"
+                    placeholder="VD: 26"
+                    class="control"
+                  />
+                </div>
+              </div>
+              <button class="btn" id="btn_b1">Tính lương</button>
+              <div class="result" id="b1_result"></div>
+            </div>
+
+            <!-- TAB: Bài 2 -->
+            <div class="tab card" id="tab-b2" hidden>
+              <h3>📊 Bài 2: Tính giá trị trung bình</h3>
+              <div class="row">
+                <input
+                  id="b2_n1"
+                  type="number"
+                  step="any"
+                  placeholder="Số 1"
+                  class="control"
+                />
+                <input
+                  id="b2_n2"
+                  type="number"
+                  step="any"
+                  placeholder="Số 2"
+                  class="control"
+                />
+                <input
+                  id="b2_n3"
+                  type="number"
+                  step="any"
+                  placeholder="Số 3"
+                  class="control"
+                />
+                <input
+                  id="b2_n4"
+                  type="number"
+                  step="any"
+                  placeholder="Số 4"
+                  class="control"
+                />
+                <input
+                  id="b2_n5"
+                  type="number"
+                  step="any"
+                  placeholder="Số 5"
+                  class="control"
+                />
+              </div>
+              <button class="btn" id="btn_b2">Tính trung bình</button>
+              <div class="result" id="b2_result"></div>
+            </div>
+
+            <!-- TAB: Bài 3 -->
+            <div class="tab card" id="tab-b3" hidden>
+              <h3>💱 Bài 3: Quy đổi USD → VND</h3>
+              <div class="row">
+                <div>
+                  <label>Tỷ giá</label>
+                  <input
+                    id="b3_rate"
+                    type="number"
+                    value="23500"
+                    min="0"
+                    class="control"
+                  />
+                </div>
+                <div>
+                  <label>Nhập USD</label>
+                  <input
+                    id="b3_usd"
+                    type="number"
+                    min="0"
+                    step="any"
+                    placeholder="VD: 2"
+                    class="control"
+                  />
+                </div>
+              </div>
+              <button class="btn" id="btn_b3">Quy đổi</button>
+              <div class="result" id="b3_result"></div>
+            </div>
+
+            <!-- TAB: Bài 4 -->
+            <div class="tab card" id="tab-b4" hidden>
+              <h3>▭ Bài 4: Diện tích & chu vi HCN</h3>
+              <div class="row">
+                <input
+                  id="b4_d"
+                  type="number"
+                  min="0"
+                  step="any"
+                  placeholder="Chiều dài"
+                  class="control"
+                />
+                <input
+                  id="b4_r"
+                  type="number"
+                  min="0"
+                  step="any"
+                  placeholder="Chiều rộng"
+                  class="control"
+                />
+              </div>
+              <button class="btn" id="btn_b4">Tính</button>
+              <div class="result" id="b4_result"></div>
+            </div>
+
+            <!-- TAB: Bài 5 -->
+            <div class="tab card" id="tab-b5" hidden>
+              <h3>🔢 Bài 5: Tính tổng 2 ký số</h3>
+              <input
+                id="b5_num"
+                type="number"
+                step="1"
+                placeholder="VD: 33"
+                class="control"
+              />
+              <button class="btn" id="btn_b5">Tính tổng</button>
+              <div class="result" id="b5_result"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
